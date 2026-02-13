@@ -1,0 +1,20 @@
+
+Version 2
+Please enter a code to break: 362182666
+Decoy message: Invalid rescue day.
+
+Version 2
+Please enter a code to break: 364686911
+Decoy message: Invalid rendezvous point.
+
+Version 2
+Please enter a code to break: 111600542
+Rescue on Monday at the river crossing.
+
+Version 2
+Please enter a code to break: 364686902
+Rescue on Thursday at St. Petes Church.
+
+Version 2
+Please enter a code to break: 332837840
+Rescue on Wednesday at the airport.

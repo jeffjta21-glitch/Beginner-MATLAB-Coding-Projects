@@ -1,0 +1,25 @@
+
+Version 1
+Please enter a code to break: 123456789
+Decoy message: Sum is odd.
+
+Version 1
+Please enter a code to break: 1234567890
+Decoy message: Not a nine-digit number.
+
+Version 1
+Please enter a code to break: 12345678
+Decoy message: Not a nine-digit number.
+
+Version 1
+Please enter a code to break: 123456789
+Decoy message: Sum is odd.
+
+Version 1
+Please enter a code to break: 364686910
+Decoy message: Sum is odd.
+
+Version 1
+Please enter a code to break: 222222222
+
+***Please note the last test gives you no output, also, the displayed results are run individually***

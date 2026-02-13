@@ -1,0 +1,8 @@
+Version 0
+Matrix A:
+    23    78     9
+    -3     5     4
+    21    -1    99
+
+Please enter a number from the keyboard:100
+   100
